@@ -48,3 +48,52 @@ requrst body example:
 }
 }
 ```
+
+## Get participant trials in an experiment
+- url /getParticipantTrials/:experimenterName/:experimentName/:participantId
+- method GET
+params:
+- experimenter name
+- experiment name
+- participant id
+
+## Get participant data as an excel objects
+Excel object is an object that contains a headers array and a lines array
+This request returns an array of excel object, each object can be written to an excel file
+- method POST
+- params: experiemnter name and experiment name
+- recieves an array of participant ids in the request body
+- example of body:
+```json
+{
+    "participant_ids": [12345, 12346]
+}
+```
+
+## Get a unified excel object of many participants
+Excel object is an object that contains a headers array and a lines array
+This request returns one excel object that includes many participants
+- url /getUnifiedParticipantsData/:experimenterName/:experimentName
+- params: experiemnter name and experiemnt name
+- recieves an array of participant ids in the request body
+- example of body:
+```json
+{
+    "participant_ids": [12345, 12346]
+}
+```
+## Get all experiemnters
+This request returns a list of all the existing experimenters (the names of all the folders in the main data directory)
+- url /getAllExperimenters
+- method GET
+
+## Get all experiments of an exparimenter
+This request returns the names of all the directories within the experimenter's directory
+- url /getExperimenterFolder/:experimenterName
+- method GET
+
+## Is alive
+This request returns "ani sheled" if the service is running
+- url /isAlive
+- method GET
+
