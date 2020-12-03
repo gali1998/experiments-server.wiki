@@ -9,11 +9,12 @@ body must include:
 - experiment_info with experimenter_name and experiment_name
 
 - request body example:
-requrst body example: {
-  "data":{
-  {
+requrst body example: 
+```json
+{
+    "data": {
 	"participant_info": {
-		"participant_id": "12345",
+		"participant_id": "12347",
 		"gender": "male",
 		"handness": "left"
 	},
@@ -40,8 +41,10 @@ requrst body example: {
 		}
 	],
 	"experiment_info": {
-		"experimenter_name": "Israel Israeli",
-		"experiment_name": "Recognition_TestStage",
-	}
-}}
+		"experimenter_name": "Israel Israeli1",
+                "experiment_name": "Recognition_TestStage1"
+	},
+    "others":{}
 }
+}
+```
