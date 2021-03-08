@@ -60,6 +60,7 @@ params:
 ## Get participant data as an excel objects
 Excel object is an object that contains a headers array and a lines array
 This request returns an array of excel object, each object can be written to an excel file
+- url: /getParticipsntsDataForExcel/:experimenterName/:experimentName
 - method POST
 - params: experiemnter name and experiment name
 - recieves an array of participant ids in the request body
